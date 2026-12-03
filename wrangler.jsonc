@@ -6,7 +6,10 @@
     "enabled": true
   },
   "assets": {
-    "directory": "."
+    // Only public/ is uploaded. Everything else in the repo folder (README, private
+    // clones such as game-night-private/, submodules) is never published.
+    "directory": "./public",
+    "not_found_handling": "404-page"
   },
   "compatibility_flags": [
     "nodejs_compat"
